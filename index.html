@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Перевірка форми та обробка подій таблиці. Лабораторна робота №5, варіант 10.">
+  <title>Дубров Дмитро Олександрович, ІО-41, ЛР №5, варіант 10</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="page-heading">
+      <p>Лабораторна робота №5 <span>·</span> Варіант 10</p>
+      <h1>Події та регулярні вирази</h1>
+      <p class="byline">Дубров Дмитро Олександрович <span>·</span> ІО-41</p>
+    </header>
+
+    <div class="panels">
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Перевірка форми</h2>
+        <form id="student-form" novalidate>
+          <div class="field">
+            <label for="full-name">ПІБ</label>
+            <input id="full-name" name="fullName" type="text" placeholder="Дубров Д.О." required aria-describedby="full-name-error">
+            <p id="full-name-error" class="error" hidden>Введіть прізвище та два ініціали з крапками.</p>
+          </div>
+          <div class="field">
+            <label for="group">Група</label>
+            <input id="group" name="group" type="text" placeholder="ІО-41" required aria-describedby="group-error">
+            <p id="group-error" class="error" hidden>Введіть дві літери, дефіс і дві цифри.</p>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="(000)-123-45-67" required aria-describedby="phone-error">
+            <p id="phone-error" class="error" hidden>Використайте формат (000)-123-45-67.</p>
+          </div>
+          <div class="field">
+            <label for="address">Адреса</label>
+            <input id="address" name="address" type="text" placeholder="м. 123456" required aria-describedby="address-error">
+            <p id="address-error" class="error" hidden>Введіть «м. », а потім рівно шість цифр.</p>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="student@demo.com" required aria-describedby="email-error">
+            <p id="email-error" class="error" hidden>Введіть адресу у форматі student@demo.com.</p>
+          </div>
+          <div class="actions">
+            <button class="button primary" type="submit">Перевірити дані</button>
+            <button class="button secondary" id="fill-example" type="button">Заповнити приклад</button>
+          </div>
+          <p id="form-status" class="status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="table-title">
+        <h2 id="table-title">Таблиця 6×6</h2>
+        <p class="section-description">Наведіть курсор, клацніть або двічі клацніть клітинку №10.</p>
+        <div class="palette">
+          <label for="palette-color">Колір палітри</label>
+          <input id="palette-color" type="color" value="#99e6d0">
+          <output id="color-code" for="palette-color">#99E6D0</output>
+          <button class="button secondary reset" id="reset-colors" type="button">Скинути кольори</button>
+        </div>
+        <table aria-label="Клітинки від 1 до 36">
+          <tbody id="color-grid"></tbody>
+        </table>
+        <dl class="event-list">
+          <div><dt>Наведення</dt><dd>Випадковий колір для №10</dd></div>
+          <div><dt>Клік</dt><dd>Колір палітри для №10</dd></div>
+          <div><dt>Подвійний клік</dt><dd>Колір палітри для №10 та №12</dd></div>
+        </dl>
+        <p id="table-status" class="status" role="status"></p>
+      </section>
+    </div>
+  </main>
+
+  <template id="result-template">
+    <article class="results">
+      <p class="verified">Перевірку пройдено</p>
+      <h1 id="result-title">Введені дані</h1>
+      <dl class="result-list"></dl>
+    </article>
+  </template>
+
+  <dialog id="result-dialog" aria-labelledby="result-title">
+    <div id="dialog-content"></div>
+    <form method="dialog"><button type="submit" class="button primary">Закрити</button></form>
+  </dialog>
+</body>
+</html>
