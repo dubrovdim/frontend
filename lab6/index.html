@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Завантаження випадкового профілю через Fetch API. Лабораторна робота №6, варіант 10.">
+  <title>Дубров Дмитро Олександрович, ІО-41, ЛР №6, варіант 10</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="page-heading">
+      <p class="course">Лабораторна робота №6 · Варіант 10</p>
+      <h1>Випадковий профіль</h1>
+      <p class="byline">Дубров Дмитро Олександрович · ІО-41</p>
+    </header>
+
+    <section class="panel" aria-labelledby="section-title">
+      <div class="toolbar">
+        <h2 id="section-title">Дані з Random User API</h2>
+        <button id="load-profile" type="button">Завантажити профіль</button>
+      </div>
+      <p id="status" class="status" role="status">Натисніть кнопку, щоб отримати випадковий профіль.</p>
+
+      <div id="result" aria-busy="false">
+        <article id="profile" class="profile" aria-labelledby="profile-title" hidden>
+          <figure class="portrait">
+            <img id="picture" width="192" height="192" alt="Фото з випадкового профілю">
+            <figcaption id="photo-error" hidden>Фото недоступне</figcaption>
+          </figure>
+          <div class="details">
+            <h3 id="profile-title">Відомості профілю</h3>
+            <dl>
+              <div><dt>Мобільний телефон</dt><dd id="cell"></dd></div>
+              <div><dt>Місто</dt><dd id="city"></dd></div>
+              <div><dt>E-mail</dt><dd id="email"></dd></div>
+              <div><dt>Координати</dt><dd id="coordinates"></dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+      <noscript><p class="status" data-state="error">Увімкніть JavaScript, щоб завантажувати профілі.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>
