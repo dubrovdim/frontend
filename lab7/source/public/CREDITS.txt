@@ -25,3 +25,10 @@ CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 
 Зміни фотографій галереї: зменшено роздільну здатність і збережено у форматі WebP. Для кожної копії застосовано вихідну ліцензію.
+
+Фото Будапешта
+
+«Danube panorama at dusk Budapest 2025.jpeg» - Furkan Akkurt
+Джерело: https://commons.wikimedia.org/wiki/File:Danube_panorama_at_dusk_Budapest_2025.jpeg
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Використано версію фото з ЛР №4, зменшену до 960 × 720 px.
